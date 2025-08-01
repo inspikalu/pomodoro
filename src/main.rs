@@ -24,10 +24,8 @@ async fn main() {
     };
 
     let time_in_minutes = match mode {
-        // "work" => 60,
-        // "break" => 20,
-        "work" => 6,
-        "break" => 2,
+        "work" => 60,
+        "break" => 20,
         _ => {
             eprintln!("Invalid mode argument");
             process::exit(1);
